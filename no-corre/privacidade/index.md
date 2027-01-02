@@ -96,6 +96,18 @@ Você pode pedir acesso, correção ou exclusão dos seus dados, ou pedir que el
 
 Para apagar o seu progresso, use **Configurações > APAGAR PROGRESSO** dentro do jogo. Se você só desinstalar o app com o backup do Android ligado, o progresso pode voltar quando você instalar de novo. Para os dados tratados pelo Google nos anúncios, use os controles da sua Conta Google e do Android.
 
+## Como pedir a exclusão dos seus dados {#excluir-dados}
+
+Isto vale para o jogo **No Corre: Motoboy**.
+
+1. Escreva para <emaildoalanqueiroz@gmail.com> com o assunto "Excluir meus dados".
+2. Diga o modelo do aparelho e os dias e horários em que você jogou. Isso ajuda a achar as suas estatísticas.
+3. Não mande senha, documento nem cartão.
+
+**O que pode ser apagado:** as estatísticas de uso, se der para achar quais são as suas. Sem pedido, elas são apagadas depois de cerca de 14 meses.
+
+**O que fica:** a lista de vendas do Google Play, usada para reembolso e obrigações fiscais, e os dados que o Google trata nos anúncios, que você controla na sua Conta Google e no Android.
+
 ## Mudanças nesta política
 
 Se esta política mudar, a nova versão será publicada nesta mesma página, com a data de atualização no topo.
